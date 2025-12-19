@@ -8,4 +8,9 @@ INTERN ID:APSPL2524972
 
 DURATION:6 WEEKS
 
-https://www.linkedin.com/posts/vyshnavi-reddy-bhumireddy-6046b8376_apexplanet-internship-task2-activity-7407641453817946112-uMyV?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAAF0CHGQBbUL6j4zxIKLupmuN-MfbnUxaICc&utm_campaign=copy_link
+Task 2 – Intermediate Web Development
+Implemented intermediate HTML, CSS, and JavaScript concepts to build a structured, responsive, and interactive web interface.
+Technologies: HTML, CSS, JavaScript
+
+<img width="1470" height="956" alt="Screenshot 2025-12-19 at 10 17 36 AM" src="https://github.com/user-attachments/assets/2f1a4205-09b3-4e3f-bb73-2ca43fbaeb38" />
+
