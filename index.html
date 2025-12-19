@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 2 | Intermediate HTML CSS JS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🚀 Task-2 Mini Project</h1>
+    <p>Contact Form & Dynamic To-Do List</p>
+</header>
+
+<div class="container">
+
+    <!-- CONTACT FORM -->
+    <section class="card">
+        <h2>📩 Contact Form</h2>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name">
+            <input type="email" id="email" placeholder="Your Email">
+            <textarea id="message" placeholder="Your Message"></textarea>
+
+            <button type="submit">Send Message</button>
+            <p id="formMsg"></p>
+        </form>
+    </section>
+
+    <!-- TODO LIST -->
+    <section class="card">
+        <h2>📝 To-Do List</h2>
+
+        <div class="todo-input">
+            <input type="text" id="taskInput" placeholder="Enter a task">
+            <button onclick="addTask()">Add</button>
+        </div>
+
+        <ul id="taskList"></ul>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
